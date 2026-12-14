@@ -1,0 +1,746 @@
+[
+ {
+  "id": "customeroutcomes",
+  "name": "Thinks in customer outcomes",
+  "value": "Customer first",
+  "levels": {
+   "IC1": {
+    "meets": "Understands who the feature is for and checks work against their needs.",
+    "doesNotMeet": "Designs to the brief without asking who it is for."
+   },
+   "IC2": {
+    "meets": "Frames work around a customer problem and defines what success looks like for them.",
+    "doesNotMeet": "Describes success as shipping, not as a change for the customer."
+   },
+   "IC3": {
+    "meets": "Ties the area's priorities to customer outcomes and pushes back on output for its own sake.",
+    "doesNotMeet": "Accepts output targets without linking them to customer value."
+   },
+   "IC4": {
+    "meets": "Shapes roadmaps across areas around measurable customer outcomes.",
+    "doesNotMeet": "Lets roadmaps drift toward internal priorities without challenge."
+   },
+   "IC5": {
+    "meets": "Sets the customer outcome framing that a whole portfolio is measured by.",
+    "doesNotMeet": "Leaves outcome framing to others at the portfolio level."
+   },
+   "M1": {
+    "meets": "Makes customer outcomes the basis for the team's priorities and reviews.",
+    "doesNotMeet": "Lets the team measure itself by output alone."
+   },
+   "M2": {
+    "meets": "Builds planning and review rituals across teams around customer outcomes.",
+    "doesNotMeet": "Runs teams with inconsistent or missing outcome measures."
+   },
+   "M3": {
+    "meets": "Holds the organization accountable to customer outcomes at the leadership level.",
+    "doesNotMeet": "Does not raise customer outcomes in leadership decisions."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a feature where you defined success from the customer's side. How did you measure it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you pushed back on a request because it would not help customers.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you find out whether something you shipped actually helped?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "A PM asks for a feature a large customer wants. Most users would never use it. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make sure your team is measured by outcomes, not output?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time you changed a team's priorities based on customer evidence.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you keep customer outcomes visible in leadership conversations?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you coach a designer to think beyond the feature they own?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "clearcalls",
+  "name": "Makes clear calls",
+  "value": "Own it",
+  "levels": {
+   "IC1": {
+    "meets": "Makes decisions within own tasks and explains the reasoning.",
+    "doesNotMeet": "Waits for others to decide small things."
+   },
+   "IC2": {
+    "meets": "Makes timely calls on own features with incomplete information and revisits them when needed.",
+    "doesNotMeet": "Delays decisions until every question is answered."
+   },
+   "IC3": {
+    "meets": "Makes calls that affect several teams and documents the trade-offs.",
+    "doesNotMeet": "Avoids calls that cross team lines."
+   },
+   "IC4": {
+    "meets": "Makes high stakes calls across areas and helps others decide faster.",
+    "doesNotMeet": "Escalates decisions that should be theirs."
+   },
+   "IC5": {
+    "meets": "Makes calls that set direction for the portfolio and stands behind them.",
+    "doesNotMeet": "Leaves direction vague to avoid being wrong."
+   },
+   "M1": {
+    "meets": "Creates clarity on who decides what, and makes hard team calls on time.",
+    "doesNotMeet": "Lets decisions stall or reopen without reason."
+   },
+   "M2": {
+    "meets": "Makes organization level calls with incomplete information and owns the result.",
+    "doesNotMeet": "Avoids unpopular organization level decisions."
+   },
+   "M3": {
+    "meets": "Makes strategic calls for the business unit and changes course openly when needed.",
+    "doesNotMeet": "Hedges on strategic direction."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a decision you made with incomplete information. How did it turn out?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you changed a decision after new information came in.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you document a trade-off so others can follow your reasoning?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Two senior stakeholders want opposite things and the deadline is Friday. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make it clear who decides what on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about an unpopular call you made. How did you handle the reaction?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you help your team make decisions faster?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you reversed one of your own decisions. How did you communicate it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "fastwithcare",
+  "name": "Moves fast with care",
+  "value": "Own it",
+  "levels": {
+   "IC1": {
+    "meets": "Delivers own work on time and flags risks early.",
+    "doesNotMeet": "Misses dates without warning."
+   },
+   "IC2": {
+    "meets": "Finds ways to ship sooner without lowering the quality that matters.",
+    "doesNotMeet": "Polishes past the point of value, or ships with avoidable quality issues."
+   },
+   "IC3": {
+    "meets": "Keeps a product area moving and removes blockers for others.",
+    "doesNotMeet": "Lets blockers sit until someone else removes them."
+   },
+   "IC4": {
+    "meets": "Speeds up delivery across areas by fixing how work flows.",
+    "doesNotMeet": "Accepts slow cross team processes as fixed."
+   },
+   "IC5": {
+    "meets": "Shapes how the portfolio balances speed and quality.",
+    "doesNotMeet": "Treats speed and quality as a fixed trade-off."
+   },
+   "M1": {
+    "meets": "Sets a pace the team can sustain and protects focus.",
+    "doesNotMeet": "Burns the team out to hit dates, or lets work drift."
+   },
+   "M2": {
+    "meets": "Improves delivery across teams through process and staffing.",
+    "doesNotMeet": "Leaves delivery problems across teams unaddressed."
+   },
+   "M3": {
+    "meets": "Builds an organization that ships quickly and reliably.",
+    "doesNotMeet": "Tolerates slow or unreliable delivery across the organization."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you shipped faster by changing how you worked.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you chose to ship something less polished. How did you decide?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you flag a risk to a deadline?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "The launch is in two days and you find an accessibility issue. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "When did your team last trade polish for a date, and was it the right call?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a process you changed that made the team faster.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you protect your team's focus when requests keep coming in?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you pushed back on a date to protect quality.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "wholesystem",
+  "name": "Sees the whole system",
+  "value": "Build together",
+  "levels": {
+   "IC1": {
+    "meets": "Understands how own work fits into the wider product.",
+    "doesNotMeet": "Designs in isolation from the rest of the product."
+   },
+   "IC2": {
+    "meets": "Spots dependencies with other teams early and coordinates on them.",
+    "doesNotMeet": "Finds dependencies late, when they become blockers."
+   },
+   "IC3": {
+    "meets": "Aligns work across teams so the product feels like one thing.",
+    "doesNotMeet": "Lets inconsistencies across teams ship."
+   },
+   "IC4": {
+    "meets": "Connects strategy across areas and spots conflicts before they ship.",
+    "doesNotMeet": "Misses conflicts between area strategies."
+   },
+   "IC5": {
+    "meets": "Shapes how the whole portfolio fits together.",
+    "doesNotMeet": "Leaves portfolio coherence to chance."
+   },
+   "M1": {
+    "meets": "Builds working relationships across teams so gaps get caught.",
+    "doesNotMeet": "Lets cross team gaps go unnoticed."
+   },
+   "M2": {
+    "meets": "Designs the organization so teams can work together easily.",
+    "doesNotMeet": "Designs teams around reporting lines rather than the work."
+   },
+   "M3": {
+    "meets": "Shapes how design fits with the rest of the company.",
+    "doesNotMeet": "Leaves design disconnected from company strategy."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you found a conflict between your work and another team's.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you keep up with what other teams are building?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you made two teams' work feel like one product.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Three teams are each designing their own version of a filter panel. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make sure your teams' work adds up to one product?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time you reorganized work so teams could collaborate better.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you connect your team to company strategy?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you handle overlapping ownership between teams?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "raisesbar",
+  "name": "Raises the bar",
+  "value": "Build together",
+  "levels": {
+   "IC1": {
+    "meets": "Asks for feedback and uses it to improve.",
+    "doesNotMeet": "Avoids feedback or does not act on it."
+   },
+   "IC2": {
+    "meets": "Holds own work to a high standard and gives useful feedback to peers.",
+    "doesNotMeet": "Accepts work that is good enough when better is within reach."
+   },
+   "IC3": {
+    "meets": "Raises quality for the area through reviews and examples.",
+    "doesNotMeet": "Gives feedback that is vague or rare."
+   },
+   "IC4": {
+    "meets": "Sets quality standards that other teams adopt.",
+    "doesNotMeet": "Keeps standards local to own team."
+   },
+   "IC5": {
+    "meets": "Defines what great looks like for the company's design.",
+    "doesNotMeet": "Leaves quality undefined at the company level."
+   },
+   "M1": {
+    "meets": "Sets clear quality expectations and holds the team to them.",
+    "doesNotMeet": "Leaves quality expectations unclear."
+   },
+   "M2": {
+    "meets": "Builds review practices that raise quality across teams.",
+    "doesNotMeet": "Runs reviews that do not improve the work."
+   },
+   "M3": {
+    "meets": "Sets the quality bar for the organization and its hiring.",
+    "doesNotMeet": "Lowers the bar in hiring or delivery under pressure."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "What is the most useful critique you got this year?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you give feedback to a peer whose work is not good enough?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe something you made better than anyone asked for. Why?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Your team wants to ship a design you think is not ready. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you define quality for your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a review practice you introduced.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you handle a designer whose work is consistently below the bar?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you keep the hiring bar high when you need to hire quickly?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "growspeople",
+  "name": "Grows people",
+  "value": "Build together",
+  "levels": {
+   "IC1": {
+    "meets": "Helps teammates when asked and shares what they learn.",
+    "doesNotMeet": "Keeps knowledge to themselves."
+   },
+   "IC2": {
+    "meets": "Mentors newer designers informally.",
+    "doesNotMeet": "Does not help newer designers when they struggle."
+   },
+   "IC3": {
+    "meets": "Mentors several designers and helps them grow in scope.",
+    "doesNotMeet": "Mentors only when asked, without follow through."
+   },
+   "IC4": {
+    "meets": "Grows senior designers and builds learning across teams.",
+    "doesNotMeet": "Focuses on own growth over others'."
+   },
+   "IC5": {
+    "meets": "Grows the next generation of design leaders.",
+    "doesNotMeet": "Does not invest in future leaders."
+   },
+   "M1": {
+    "meets": "Sets growth plans with each report and gives honest feedback.",
+    "doesNotMeet": "Avoids hard feedback or growth conversations."
+   },
+   "M2": {
+    "meets": "Builds leaders and moves people to where they can grow.",
+    "doesNotMeet": "Keeps strong people in place rather than helping them grow."
+   },
+   "M3": {
+    "meets": "Builds the talent strategy for the organization.",
+    "doesNotMeet": "Has no plan for talent across the organization."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about someone you helped grow. What did you do?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you share what you learn with your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe feedback you gave that helped someone improve.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "A new designer on your team keeps making the same mistake. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you build a growth plan with a report?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about someone you promoted. How did you know they were ready?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you handle a report who is not growing?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you develop leaders on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "learnsoutloud",
+  "name": "Learns out loud",
+  "value": "Stay curious",
+  "levels": {
+   "IC1": {
+    "meets": "Asks questions and shares what they do not know.",
+    "doesNotMeet": "Hides gaps or mistakes."
+   },
+   "IC2": {
+    "meets": "Tries new methods and tools, and shares what worked and what did not.",
+    "doesNotMeet": "Sticks to familiar methods."
+   },
+   "IC3": {
+    "meets": "Brings new practices to the area and teaches them.",
+    "doesNotMeet": "Keeps new practices to themselves."
+   },
+   "IC4": {
+    "meets": "Brings outside thinking into the company's design practice.",
+    "doesNotMeet": "Ignores what is happening outside the company."
+   },
+   "IC5": {
+    "meets": "Shapes the company's design practice from the edge of the field.",
+    "doesNotMeet": "Lets the practice fall behind the field."
+   },
+   "M1": {
+    "meets": "Builds time and space for the team to learn.",
+    "doesNotMeet": "Leaves no room for learning."
+   },
+   "M2": {
+    "meets": "Builds a learning culture across teams.",
+    "doesNotMeet": "Lets teams learn in isolation."
+   },
+   "M3": {
+    "meets": "Builds an organization that keeps learning as the field changes.",
+    "doesNotMeet": "Lets the organization fall behind."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about something new you learned this year and how you used it.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a mistake you made and what you changed afterward.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you keep up with changes in the field, including AI?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "You are asked to design for a domain you know nothing about. How do you start?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make it safe for your team to make mistakes?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a new practice your team adopted because of you.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you make time for learning when the roadmap is full?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How are you helping your team keep up with AI?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "earnstrust",
+  "name": "Earns trust",
+  "value": "Stay curious",
+  "levels": {
+   "IC1": {
+    "meets": "Does what they say and is honest about progress.",
+    "doesNotMeet": "Overpromises or hides problems."
+   },
+   "IC2": {
+    "meets": "Is open about trade-offs and mistakes, and keeps commitments.",
+    "doesNotMeet": "Avoids talking about mistakes."
+   },
+   "IC3": {
+    "meets": "Is a trusted partner across functions and handles conflict directly.",
+    "doesNotMeet": "Avoids conflict or handles it indirectly."
+   },
+   "IC4": {
+    "meets": "Is trusted by leaders across areas to give honest input.",
+    "doesNotMeet": "Tells leaders what they want to hear."
+   },
+   "IC5": {
+    "meets": "Is trusted across the company to say hard things.",
+    "doesNotMeet": "Holds back hard truths."
+   },
+   "M1": {
+    "meets": "Builds trust through transparency about decisions and changes.",
+    "doesNotMeet": "Keeps decisions and changes opaque."
+   },
+   "M2": {
+    "meets": "Builds trust across teams through fair and open leadership.",
+    "doesNotMeet": "Plays favorites across teams."
+   },
+   "M3": {
+    "meets": "Builds trust in design at the leadership level.",
+    "doesNotMeet": "Loses the trust of peers in leadership."
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you had to deliver bad news about your own work.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you build trust with a new team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a conflict with a colleague and how you resolved it.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "You realize a number in your shared deck was wrong after the meeting. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you build trust when you join a new team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time you lost a team's trust. How did you rebuild it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you communicate a reorg or other change?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you handle conflict between two people on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ }
+]

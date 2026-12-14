@@ -1,0 +1,1760 @@
+[
+ {
+  "id": "visualdesign",
+  "name": "Visual Design",
+  "category": "Craft",
+  "definition": "Uses type, color, layout and hierarchy to make interfaces clear, consistent and pleasant to use. Sweats the details without losing sight of the user's task.",
+  "artifacts": "High fidelity screens, visual specs, component designs, before and after comparisons.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Pick a screen you are proud of. Walk me through the visual decisions and what each one was for.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time a visual choice you liked tested badly. What did you change?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide when a design is polished enough to ship?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How have AI image or layout tools changed the way you explore visual directions?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    },
+    {
+     "text": "A stakeholder asks for their brand color on every button. How do you respond?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you keep visual quality consistent across a team without becoming the bottleneck?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about raising the visual bar on a team. What did you change first?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you give visual feedback that teaches rather than just fixes?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What guidance have you given your team on using AI generated visuals in product work?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "interactiondesign",
+  "name": "Interaction Design",
+  "category": "Craft",
+  "definition": "Designs flows, states and behaviors that feel obvious to users, including edge cases, errors, empty states and accessibility.",
+  "artifacts": "User flows, wireframes, state diagrams, interactive prototypes, accessibility annotations.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Walk me through a complex flow you designed. Where did users get stuck, and how did you find out?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design for error and empty states? Give me a specific example.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time you simplified an interaction by removing steps. What did you trade off?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design interactions for a feature where the system's response is not predictable, such as AI output?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    },
+    {
+     "text": "How do you make sure a flow works with a keyboard and a screen reader?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you review interaction work from your team? What do you look for first?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time two designers on your team solved the same pattern differently. What did you do?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you make sure edge cases are designed, not discovered in QA?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What does a good review of an AI flow look like on your team?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "informationarchitecture",
+  "name": "Information Architecture",
+  "category": "Craft",
+  "definition": "Structures content and navigation so people can find what they need and understand where they are.",
+  "artifacts": "Tree tests, card sort results, menu models, naming glossaries.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you restructured navigation. How did you know the new structure was better?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you name things when users, engineers and the business all use different words?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through how you would organize a settings area that has grown to 80 options.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "A product has three teams adding pages to the same menu. How would you approach it?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you keep information architecture coherent when many teams ship into one product?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a structural change you pushed for across teams. How did you get agreement?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide when IA work deserves dedicated time on the roadmap?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you grow IA skills on a team that mostly works on features?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "usercentereddesign",
+  "name": "User-centered Design",
+  "category": "Craft",
+  "definition": "Keeps real users at the center of decisions. Frames problems from their point of view, tests ideas early, and changes course based on what is learned.",
+  "artifacts": "Problem statements, journey maps, research plans, prototype test results, design rationale tied to user evidence.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a project where what you learned from users changed the direction. What did you do with it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you frame a problem before you start designing? Walk me through a real example.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you had very little access to users. How did you still keep them at the center?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you use AI tools to prototype or test ideas faster, and where do you not trust them?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    },
+    {
+     "text": "How do you choose the right fidelity for a prototype?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make sure your team talks to users regularly, not only at the start of a project?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time your team's research contradicted a leadership request. What happened?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you coach a designer who jumps to solutions too quickly?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What role do AI tools play in your team's research and testing today?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "designstrategy",
+  "name": "Design Strategy",
+  "category": "Craft",
+  "definition": "Connects design work to product and business goals. Sets a direction others can follow and makes the case for where design should invest.",
+  "artifacts": "Experience visions, principles, opportunity maps, roadmaps, success metrics.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you shaped what got built, not only how it looked.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you connect a design decision to a business outcome? Give me an example with numbers if you have them.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through a vision piece you created. Who was it for, and what changed because of it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "If you joined a team with no clear product strategy, what would you do in your first month?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    },
+    {
+     "text": "How is AI changing the strategy for a product you have worked on?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you set design direction across several teams without dictating solutions?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a strategic bet you made for your team that did not pay off. What did you learn?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide where your team should invest when everything feels urgent?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Which AI bet is your team making this year, and what would make you drop it?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "contentdesign",
+  "name": "Content Design",
+  "category": "Craft",
+  "definition": "Writes and structures words in the interface so they are clear, useful and consistent, and treats content as part of the design, not an afterthought.",
+  "artifacts": "Microcopy, content guidelines, error message sets, content models, tested copy variants.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Show me an example where changing the words fixed a usability problem.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you write an error message? Walk me through one you are proud of.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work with content designers or writers when your team has them, and when it does not?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design and review copy that an AI model generates at run time?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make content quality part of your team's definition of done?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about building content guidelines that people actually used.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you staff content work when there is no dedicated writer?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What standards have you set for AI generated text in your product?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "systemsthinking",
+  "name": "Systems Thinking",
+  "category": "Craft",
+  "definition": "Sees how parts of a product, service and organization affect each other. Designs reusable patterns and anticipates the knock on effects of a change.",
+  "artifacts": "System maps, service blueprints, component and pattern specs, dependency diagrams.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time a change you designed had effects outside your feature. How did you find them?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through how you decide whether something should become a reusable component or stay one off.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work within a design system when it does not quite fit your need?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Sketch out the parts of a system you worked on and how they connect.",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    },
+    {
+     "text": "How would you design a pattern that has to work for both human and AI generated content?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make sure work across your teams adds up to one coherent product?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time you fixed a problem at the system level instead of the screen level.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you invest in a design system without slowing down feature teams?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you stop AI features from becoming a sidebar bolted onto every page?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "researchinsight",
+  "name": "Research & Insight",
+  "category": "Craft",
+  "definition": "Chooses fitting research methods, reads data with care, and turns findings into decisions. Values evidence over opinion, including their own.",
+  "artifacts": "Research plans, synthesis boards, insight reports, experiment results, metric dashboards.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a research finding that surprised you. What did you do with it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide between a quick test and a proper study?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through a time you used product data to make a design decision.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you use AI to help synthesize research, and how do you check its output?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you build a habit of evidence based decisions on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time your team had data that pointed two ways. How did you decide?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work with researchers and data partners so insights reach decisions?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What guardrails have you set for AI assisted research on your team?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "prototyping",
+  "name": "Prototyping & Technical Fluency",
+  "category": "Craft",
+  "definition": "Understands how products are built well enough to make realistic decisions, work closely with engineers, and prototype in code or tools when it helps.",
+  "artifacts": "Coded prototypes, technical specs, engineering hand off notes, QA reviews.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a prototype that answered a question a static design could not.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work with engineers when a design turns out to be expensive to build?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through how you hand off a complex feature.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Have you built a working prototype with AI coding tools? What did you learn?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make sure your designers and engineers work as one team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about raising the technical fluency of your team.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide when your team should prototype in code?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How are AI coding tools changing your team's workflow?",
+     "tag": "AI Focus",
+     "ai": true,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "storytelling",
+  "name": "Storytelling & Communication",
+  "category": "Collaboration",
+  "definition": "Explains work and reasoning clearly to different audiences, in writing and out loud, so others can understand, challenge and act on it.",
+  "artifacts": "Presentations, design reviews, written proposals, recorded walkthroughs.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me how you would present the same project to an engineer and to an executive.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time your presentation did not land. What did you change?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you write up a design decision so people who were not in the room understand it?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "You have five minutes with a VP and a half finished design. What do you show?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you coach a designer before a big review?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a message you had to deliver to leadership that they did not want to hear.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you communicate your team's impact to the rest of the company?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you adjust how you communicate with each person on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "crossfunctional",
+  "name": "Cross-functional Influence",
+  "category": "Collaboration",
+  "definition": "Builds strong working relationships with product, engineering and other partners, and moves decisions forward without relying on authority.",
+  "artifacts": "Shared roadmaps, decision logs, partner feedback, joint planning artifacts.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you disagreed with a product manager. How was it resolved?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you build trust with a new engineering partner?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a decision you influenced without having the final say.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Engineering says your design will take three times longer than planned. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you partner with product and engineering leaders on priorities?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time a partner team was blocking your team. What did you do?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you make sure design has a voice early in planning?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you coach your designers to influence without authority?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "designadvocacy",
+  "name": "Design Advocacy",
+  "category": "Collaboration",
+  "definition": "Makes the case for users and for good design across the company. Shares methods and thinking so others get better at it too.",
+  "artifacts": "Talks, internal guides, workshops, mentoring, community contributions.",
+  "scale": "core",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about a time you changed how a non design team thinks about users.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How have you shared what you know beyond your own team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Describe a time you pushed back on a decision for the user's sake. What happened?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Leadership wants to skip research to hit a date. How do you respond?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "You join a company with no design culture. What is the first ritual you start?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a design practice you introduced that spread to other teams.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you make your team visible without making it about yourself?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you represent design when you are the only designer in the room?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aiworkflow",
+  "name": "AI-assisted Workflow",
+  "category": "AI",
+  "definition": "Uses AI tools in everyday design work to go faster and explore more, while keeping judgment and quality with the designer.",
+  "artifacts": "Examples of AI assisted exploration, prompt libraries, documented workflows, before and after comparisons.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Walk me through a recent task where you used AI. What did it do well, and what did you redo?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide which parts of your work to hand to an AI tool?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you check AI output before it goes into your work?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Show me a prompt you reuse. Why is it written that way?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ],
+   "leader": [
+    {
+     "text": "Which step of your team's workflow looks most different than a year ago?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you measure whether AI tools are actually helping your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you handle a designer who relies on AI too much, or refuses to use it at all?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What policies or habits have you set for AI use on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aiinteraction",
+  "name": "AI Interaction Patterns",
+  "category": "AI",
+  "definition": "Knows the common patterns for AI features, such as chat, inline suggestions, agents and summaries, and when each one fits the user's task.",
+  "artifacts": "Pattern comparisons, AI feature flows, prompt and response specs.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Sets the bar",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "When is chat the right interface for an AI feature, and when is it not?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Walk me through an AI feature you designed. Why that pattern?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design for an agent that takes actions on the user's behalf?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "A team wants to add a chatbot to every page. How do you respond?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you keep AI patterns consistent across teams building AI features?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you help your team choose the right AI pattern?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about an AI pattern your team decided not to use. Why?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How are you building shared AI patterns into the design system?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aitrust",
+  "name": "Designing for Trust & Explainability",
+  "category": "AI",
+  "definition": "Helps users understand what an AI system did and why, how confident it is, and how to check or correct it.",
+  "artifacts": "Explanation patterns, confidence indicators, source citations, user trust research.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "How do you show users why an AI made a recommendation?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a time users trusted an AI feature too much, or not enough. What did you change?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design for an AI that is often right but sometimes confidently wrong?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "An AI flags a transaction as fraud. Sketch what the reviewer needs to see.",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make trust and explainability part of your team's review process?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you balance explanation with keeping the interface simple?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about setting a standard for AI transparency in your product.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work with data science on explainability?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aifailure",
+  "name": "AI Failure & Recovery Design",
+  "category": "AI",
+  "definition": "Designs for the ways AI features go wrong, such as wrong answers, partial results, slow responses and refusals, and gives users a clear way to recover.",
+  "artifacts": "Failure mode maps, fallback flows, error state designs, red team findings.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Walk me through the failure modes of an AI feature you worked on. Which did you design for first?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design a fallback when the AI cannot help?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you test for failure before launch?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "The AI summary leaves out the one detail that matters. How would the user notice and recover?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you make failure design a standard part of AI projects on your team?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about an AI failure that reached users. What did your team change afterward?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you work with engineering on monitoring AI quality after launch?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you prioritize failure work against new features?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aiethics",
+  "name": "Responsible AI",
+  "category": "AI",
+  "definition": "Considers bias, privacy, consent and harm when designing AI features, and raises concerns early.",
+  "artifacts": "Risk assessments, inclusive testing plans, consent flows, policy reviews.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Walk me through a feature you would not ship as designed because of who it could hurt.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How would you test an AI feature for bias?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you design consent for using someone's data to train or personalize a model?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "A feature works much better for one group of users than another. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "Where in your team's process does someone ask who an AI feature could harm?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a hard call your team made on an AI feature for ethical reasons.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you partner with legal, privacy and policy teams?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you make it safe for designers to raise concerns?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ },
+ {
+  "id": "aiprototyping",
+  "name": "AI Prototyping",
+  "category": "AI",
+  "definition": "Prototypes AI experiences with real or realistic model output, so the team can judge how they feel before building them.",
+  "artifacts": "Working AI prototypes, prompt experiments, evaluation sets, test session recordings.",
+  "scale": "ai",
+  "levels": {
+   "IC1": {
+    "proficiency": "Aware",
+    "note": ""
+   },
+   "IC2": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC3": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "IC4": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "IC5": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M1": {
+    "proficiency": "Applies",
+    "note": ""
+   },
+   "M2": {
+    "proficiency": "Leads",
+    "note": ""
+   },
+   "M3": {
+    "proficiency": "Leads",
+    "note": ""
+   }
+  },
+  "questions": {
+   "ic": [
+    {
+     "text": "Tell me about an AI prototype you built. What did it show that mocks could not?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you prototype with real model output instead of perfect fake responses?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you write a system prompt for a prototype? Walk me through one.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "You have one day to test whether an AI assistant idea is worth building. What do you do?",
+     "tag": "Situational",
+     "ai": false,
+     "situational": true
+    }
+   ],
+   "leader": [
+    {
+     "text": "How do you help your team prototype AI experiences quickly?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "How do you decide when an AI prototype is good enough to hand to engineering?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "Tell me about a prototype that changed a roadmap decision.",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    },
+    {
+     "text": "What tools and skills have you invested in for AI prototyping?",
+     "tag": "",
+     "ai": false,
+     "situational": false
+    }
+   ]
+  }
+ }
+]

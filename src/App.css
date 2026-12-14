@@ -569,9 +569,19 @@ a:focus-visible,
 .grid-item-illustration--hairline .hairline-stage {
   position: absolute; inset: var(--hairline-inset, 20px); width: auto; height: auto;
   aspect-ratio: auto;
-  /* figures leave margin inside their 400 × 320 frame */
-  transform: scale(1.38);
+  /* figures leave margin inside their 400 × 320 frame; --hl-fit and --hl-dy
+     even out each figure's drawn size and height in the tile (see DESIGN.md) */
+  transform: translateY(var(--hl-dy, 0%)) scale(calc(1.38 * var(--hl-fit, 1)));
 }
+.hairline-stage[data-hairline="folder"]   { --hl-fit: 1.04; --hl-dy: 3%; }
+.hairline-stage[data-hairline="keys"]     { --hl-fit: 1.17; --hl-dy: -18%; }
+.hairline-stage[data-hairline="bricks"]   { --hl-fit: 1.04; --hl-dy: 0%; }
+.hairline-stage[data-hairline="ruler"]    { --hl-fit: 1.08; --hl-dy: -10%; }
+.hairline-stage[data-hairline="envelope"] { --hl-fit: 1.08; --hl-dy: 2%; }
+.hairline-stage[data-hairline="tokens"]   { --hl-fit: 0.94; --hl-dy: -2%; }
+.hairline-stage[data-hairline="layout"]   { --hl-fit: 0.95; --hl-dy: 1.5%; }
+.hairline-stage[data-hairline="journey"]  { --hl-fit: 1; --hl-dy: -5%; }
+.hairline-stage[data-hairline="crane"]    { --hl-fit: 0.87; --hl-dy: 4%; }
 .grid-item-portrait {
   position: absolute; bottom: 0; right: 24px;
   height: 80%; width: auto;
@@ -2577,6 +2587,248 @@ a:focus-visible,
   line-height: 1.5; letter-spacing: -0.01em; color: var(--media-caption-text);
   text-wrap: pretty;
 }
+
+/* ─── PDF Lightbox (PdfLightbox) ──────────────────────────────────────────────
+   Fills the overlay like the image and embed Lightboxes: the browser's PDF
+   renderer runs edge to edge, the shared round close control sits top-right,
+   and the caption footer carries the title and document actions. */
+.page-overlay--pdf .page-body { display: none; }
+.pdf-lb-body {
+  position: relative; z-index: 1;
+  height: 100%;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.pdf-lb-stage {
+  position: relative; flex: 1; min-height: 0;
+  background: var(--surface-1);
+}
+/* Same padding as the image Lightbox stage. */
+.pdf-lb-scroll {
+  position: absolute; inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 44px 44px 88px;
+  -webkit-overflow-scrolling: touch;
+}
+.pdf-lb-pages {
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  width: max-content; min-width: 100%; min-height: 100%;
+  justify-content: safe center; /* a fitted page sits in the middle */
+}
+.pdf-lb-page {
+  position: relative; flex-shrink: 0;
+  background: #fff; /* paper stays paper in both themes */
+  border-radius: var(--r-xs);
+  box-shadow: 0 0 0 1px var(--hairline-strong), var(--photo-card-shadow);
+  overflow: hidden;
+}
+.pdf-lb-canvas-slot,
+.pdf-lb-text-slot,
+.pdf-lb-link-slot { position: absolute; inset: 0; }
+.pdf-lb-canvas { display: block; width: 100%; height: 100%; }
+.pdf-lb-page:not(.is-rendered) { background: var(--surface-3); }
+.pdf-lb-skeleton {
+  aspect-ratio: 8.5 / 11;
+  border-radius: var(--r-xs);
+  background: var(--surface-3);
+  animation: pdf-lb-pulse 1.4s ease-in-out infinite;
+}
+@keyframes pdf-lb-pulse { 50% { opacity: 0.55; } }
+.pdf-lb-link { position: absolute; z-index: 2; border-radius: 2px; }
+.pdf-lb-link:hover { background: rgba(94, 106, 210, 0.12); }
+
+/* Text layer (from pdf.js's pdf_viewer.css, trimmed to what is used here):
+   transparent glyphs over the canvas so the text can be selected and copied. */
+.pdf-lb-page .textLayer {
+  position: absolute; inset: 0;
+  overflow: clip;
+  line-height: 1;
+  text-align: initial;
+  letter-spacing: normal; word-spacing: normal;
+  text-size-adjust: none; -webkit-text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  z-index: 1;
+  --min-font-size: 1;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size));
+  --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+.pdf-lb-page .textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+  user-select: text; -webkit-user-select: text;
+}
+.pdf-lb-page .textLayer > :not(.markedContent),
+.pdf-lb-page .textLayer .markedContent span:not(.markedContent) {
+  z-index: 1;
+  --font-height: 0;
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1;
+  --rotate: 0deg;
+  transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+.pdf-lb-page .textLayer .markedContent { display: contents; }
+.pdf-lb-page .textLayer ::selection { background: rgba(94, 106, 210, 0.28); color: transparent; }
+.pdf-lb-page .textLayer br::selection { background: transparent; }
+.pdf-lb-page .textLayer .endOfContent {
+  display: block; position: absolute; inset: 100% 0 0;
+  z-index: 0; cursor: default; user-select: none; -webkit-user-select: none;
+}
+.pdf-lb-page .textLayer.selecting .endOfContent { top: 0; }
+
+/* Floating control bar — page counter, zoom out, fit, zoom in. Theme-aware
+   glass, like the mobile "on this page" dropdown. */
+.pdf-lb-controls {
+  position: absolute; left: 50%; bottom: 20px; z-index: 3;
+  translate: -50% 0;
+  display: flex; align-items: center; gap: 2px;
+  height: 44px; padding: 0 4px 0 14px;
+  border-radius: var(--r-pill);
+  background: var(--otp-bg);
+  border: 1px solid var(--otp-tooltip-border);
+  box-shadow: 0 8px 24px var(--otp-mobile-shadow);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+  font-family: var(--font-sans); font-size: 13px; color: var(--ink-subtle);
+  white-space: nowrap;
+}
+.pdf-lb-page-field { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+.pdf-lb-page-field input {
+  min-width: 28px; height: 26px; padding: 0 4px;
+  text-align: center;
+  font: inherit; font-weight: 590; color: var(--ink);
+  background: var(--surface-1);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--r-sm);
+  field-sizing: content;
+}
+.pdf-lb-page-field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.pdf-lb-controls-divider { width: 1px; height: 20px; margin: 0 6px 0 10px; background: var(--hairline-strong); }
+.pdf-lb-control {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; padding: 0;
+  border: none; border-radius: var(--r-pill);
+  background: transparent; color: var(--ink-subtle);
+  cursor: pointer;
+  transition: color 0.14s, background 0.14s;
+}
+.pdf-lb-control:disabled { opacity: 0.35; cursor: default; }
+/* Only buttons that carry a label in data-tooltip get a tooltip bubble. */
+.pdf-lb-control:not([data-tooltip])::after,
+.pdf-lb-btn:not([data-tooltip])::after { content: none; }
+.pdf-lb-control--text {
+  width: auto; min-width: 76px; padding: 0 12px;
+  font-family: var(--font-sans); font-size: 13px; font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.pdf-lb-control svg { display: block; }
+.pdf-lb-control::after {
+  content: attr(data-tooltip);
+  position: absolute; bottom: calc(100% + 10px); left: 50%;
+  padding: 4px 8px; border-radius: 6px;
+  background: var(--surface-3);
+  box-shadow: inset 0 0 0 1px var(--hairline-strong);
+  color: var(--ink);
+  font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1.4;
+  white-space: nowrap; pointer-events: none;
+  opacity: 0; transform: translate(-50%, 4px);
+  transition: opacity 125ms ease-out, transform 125ms ease-out;
+}
+.pdf-lb-control:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+@media (hover: hover) {
+  .pdf-lb-control:not(:disabled):hover { color: var(--ink); background: var(--toggle-hover); }
+  .pdf-lb-control:not(:disabled):hover::after { opacity: 1; transform: translate(-50%, 0); transition-delay: 300ms; }
+}
+@media (max-width: 640px) {
+  .pdf-lb-scroll { padding: 52px 16px 80px; }
+  .pdf-lb-controls { bottom: 14px; }
+  .pdf-lb-page-label { display: none; }
+}
+.pdf-lb-bar { justify-content: space-between; padding-block: 6px; min-height: 48px; }
+.pdf-lb-title-wrap { min-width: 0; display: flex; align-items: center; }
+.pdf-lb-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pdf-lb-select { position: relative; display: inline-flex; align-items: center; }
+.pdf-lb-select select {
+  appearance: none; -webkit-appearance: none;
+  height: 32px; max-width: 100%;
+  padding: 0 30px 0 10px;
+  font-family: var(--font-sans); font-size: 0.8125rem; font-weight: 590;
+  letter-spacing: -0.01em; color: var(--media-caption-title);
+  background: var(--surface-1);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: background 0.14s, border-color 0.14s;
+}
+.pdf-lb-select select:hover { background: var(--toggle-hover); border-color: var(--hairline-3); }
+.pdf-lb-select select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pdf-lb-select svg { position: absolute; right: 10px; color: var(--media-caption-muted); pointer-events: none; }
+.pdf-lb-actions { display: flex; align-items: center; gap: 2px; flex-shrink: 0; margin-right: -6px; }
+.pdf-lb-btn {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; padding: 0;
+  border: none; border-radius: var(--r-md);
+  background: transparent;
+  color: var(--media-caption-muted);
+  cursor: pointer; text-decoration: none;
+  transition: color 0.14s, background 0.14s;
+}
+.pdf-lb-btn svg { display: block; }
+.pdf-lb-btn:focus-visible { outline-offset: 0; border-radius: var(--r-md); }
+/* Tooltip above the button (the footer sits at the bottom of the viewport). */
+.pdf-lb-btn::after {
+  content: attr(data-tooltip);
+  position: absolute; bottom: calc(100% + 6px); left: 50%; z-index: 5;
+  padding: 4px 8px; border-radius: 6px;
+  background: var(--surface-3);
+  box-shadow: inset 0 0 0 1px var(--hairline-strong);
+  color: var(--ink);
+  font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity 125ms ease-out, transform 125ms ease-out;
+}
+.pdf-lb-actions .pdf-lb-btn:last-child::after { left: auto; right: 0; transform: translate(0, 4px); }
+.pdf-lb-btn:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+.pdf-lb-actions .pdf-lb-btn:last-child:focus-visible::after { transform: translate(0, 0); }
+@media (hover: hover) {
+  .pdf-lb-btn:hover { color: var(--media-caption-title); background: var(--toggle-hover); }
+  .pdf-lb-btn:hover::after { opacity: 1; transform: translate(-50%, 0); transition-delay: 300ms; }
+  .pdf-lb-actions .pdf-lb-btn:last-child:hover::after { transform: translate(0, 0); }
+}
+@media (hover: none) {
+  .pdf-lb-btn--print { display: none; }
+}
+.pdf-lb-fallback {
+  height: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 12px; padding: 24px; text-align: center;
+  color: var(--ink-subtle);
+}
+.pdf-lb-fallback p {
+  margin: 0;
+  font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; color: var(--ink-muted);
+}
+.pdf-lb-fallback-actions { display: flex; gap: 8px; margin-top: 4px; }
+.pdf-lb-fallback-btn {
+  display: inline-flex; align-items: center;
+  min-height: 40px; padding: 8px 14px;
+  border: 1px solid var(--hairline); border-radius: var(--r-md);
+  background: var(--surface-1); color: var(--ink);
+  font-family: var(--font-sans); font-size: 14px; font-weight: 500; line-height: 1.2;
+  text-decoration: none;
+  transition: background 0.14s, border-color 0.14s;
+}
+.pdf-lb-fallback-btn:hover { background: var(--toggle-hover); border-color: var(--hairline-3); }
+.pdf-lb-fallback-btn--primary { background: var(--accent); border-color: transparent; color: #fff; }
+.pdf-lb-fallback-btn--primary:hover { background: var(--accent-hover); border-color: transparent; }
 
 /* ─── Comparison slider ───────────────────────────────────────────────────── */
 /* Comparison slider — outer wrapper (for expand button overlay) */

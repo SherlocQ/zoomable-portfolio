@@ -1,0 +1,79 @@
+{
+ "name": "Dig deeper",
+ "ic": [
+  {
+   "text": "Who was the person you were designing for, and what did their day look like?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "Which part of that was your idea?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "What was the option you almost chose?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "What number or signal told you it was working?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "If you started tomorrow, what would you skip?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "Who pushed back the hardest?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  }
+ ],
+ "leader": [
+  {
+   "text": "Who was the person you were designing for, and what did their day look like?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "Which part did you own, and which did you hand off?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "Who made the final call?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "What number or signal told you it was working?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "If you started tomorrow, what would you skip?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  },
+  {
+   "text": "Who on the team grew the most from it?",
+   "tag": "",
+   "ai": false,
+   "situational": false
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "levels": [
+  {
+   "id": "IC1",
+   "track": "IC",
+   "title": "Product Designer"
+  },
+  {
+   "id": "IC2",
+   "track": "IC",
+   "title": "Senior Product Designer"
+  },
+  {
+   "id": "IC3",
+   "track": "IC",
+   "title": "Staff Product Designer"
+  },
+  {
+   "id": "IC4",
+   "track": "IC",
+   "title": "Senior Staff Product Designer"
+  },
+  {
+   "id": "IC5",
+   "track": "IC",
+   "title": "Principal Product Designer"
+  },
+  {
+   "id": "M1",
+   "track": "Manager",
+   "title": "Design Manager"
+  },
+  {
+   "id": "M2",
+   "track": "Manager",
+   "title": "Senior Design Manager"
+  },
+  {
+   "id": "M3",
+   "track": "Manager",
+   "title": "Head of Design"
+  }
+ ],
+ "scopeOfImpact": {
+  "IC1": "Owns well defined features with guidance. Building a reliable craft foundation and learning how product decisions get made.",
+  "IC2": "Owns features end to end with little guidance. Starts to question the brief and connect work to user and business outcomes.",
+  "IC3": "Shapes a product area. Frames ambiguous problems, sets direction for a small group of designers, and is a trusted partner to product and engineering leads.",
+  "IC4": "Shapes direction across several product areas. Raises the quality bar for the wider team and influences roadmap decisions before they are made.",
+  "IC5": "Sets design direction for a whole portfolio. Known across the company for judgment and craft, and grows other senior designers.",
+  "M1": "Leads a team of designers on one product area. Hires, coaches and unblocks, and owns the team's quality and delivery.",
+  "M2": "Leads several teams or a large team through managers or leads. Builds the operating model and partners with product and engineering leadership on strategy.",
+  "M3": "Leads design for a business unit. Sets vision, org design and hiring bar, and represents design at the leadership table."
+ },
+ "proficiencyDefinitions": [
+  {
+   "name": "Not expected",
+   "definition": "This level is not assessed on the skill.",
+   "aiName": "Not expected",
+   "aiDefinition": "This level is not assessed on the skill."
+  },
+  {
+   "name": "Aware",
+   "definition": "Can explain the skill and spot it in others' work, but has little hands on practice.",
+   "aiName": "Aware",
+   "aiDefinition": "Has tried the tools or patterns on small, low risk tasks."
+  },
+  {
+   "name": "Applies",
+   "definition": "Uses the skill on real projects and gets good results, sometimes with input from others.",
+   "aiName": "Applies",
+   "aiDefinition": "Uses AI on everyday work and can tell when it is the wrong tool."
+  },
+  {
+   "name": "Leads",
+   "definition": "Uses the skill on hard problems without help and helps others improve at it.",
+   "aiName": "Leads",
+   "aiDefinition": "Uses AI on hard problems, knows its limits, and helps others use it well."
+  },
+  {
+   "name": "Sets the bar",
+   "definition": "Defines what good looks like for the skill across the team and teaches it.",
+   "aiName": "Sets the bar",
+   "aiDefinition": "Shapes how the whole team works with AI and sets its standards."
+  }
+ ]
+}

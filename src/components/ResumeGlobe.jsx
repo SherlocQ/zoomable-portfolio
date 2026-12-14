@@ -484,7 +484,7 @@ function GlobeCanvas({ activeIndex, chapters, showPhotos, onArrive, children }) 
   );
 }
 
-export default function ResumeGlobe({ content }) {
+export default function ResumeGlobe({ content, onDocumentClick }) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isAtStart, setIsAtStart] = useState(true);
   const rootRef = useRef(null);
@@ -625,7 +625,26 @@ export default function ResumeGlobe({ content }) {
             With over 10 years of experience across enterprise and consumer platforms, I specialize in systematic thinking, transforming fragmented systems into cohesive, scalable experiences that help people accomplish meaningful work.
           </motion.p>
           <motion.div className="resume-step-actions" custom={2} variants={fadeUp} initial="hidden" animate="show">
-            <a href={content.resumeUrl} download className="about-resume-btn">Download Résumé</a>
+            <a
+              href={asset(content.resumeUrl)}
+              className="about-resume-btn"
+              aria-haspopup="dialog"
+              // Start fetching the PDF renderer as soon as the visitor aims at the button.
+              onPointerEnter={() => { import('../utils/pdfjs'); }}
+              onFocus={() => { import('../utils/pdfjs'); }}
+              onClick={(event) => {
+                // Modified clicks keep the link's native behavior (new tab, etc.).
+                if (!onDocumentClick || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                onDocumentClick([{
+                  src: content.resumeUrl,
+                  title: content.resumeTitle || 'Résumé',
+                  downloadName: content.resumeDownloadName,
+                }]);
+              }}
+            >
+              View Resume
+            </a>
           </motion.div>
         </section>
 

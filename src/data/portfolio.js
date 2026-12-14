@@ -28,6 +28,8 @@ export const portfolioData = {
         role: 'AI Native Product Designer',
         location: 'San Francisco Bay Area',
         resumeUrl: '/resume.pdf',
+        resumeTitle: 'Chengchang Qian — Résumé',
+        resumeDownloadName: 'Chengchang-Qian-Resume.pdf',
         bio: "I'm a Staff Product Designer focused on driving experience vision for AI-native products and complex platform ecosystems.\n\nWith over 10 years of experience across enterprise and consumer platforms, I specialize in systematic thinking, transforming fragmented systems into cohesive, scalable experiences that help people accomplish meaningful work.\n\nAt ServiceNow, I lead the design and vision for AI-native customer and partner experiences, establishing foundational UX architecture and scalable interaction patterns that enable AI-assisted workflows across the ecosystem.\n\nMy work focuses on defining product vision, UX frameworks, and system-level design patterns that help organizations translate emerging technologies into cohesive, real-world product experiences.",
         journey: [
           {
@@ -1389,7 +1391,7 @@ export const portfolioData = {
         { id: 'vibe-1', type: 'page', label: 'Vibe Coding 1', span: [2, 1], tone: 'base', content: { type: 'embed', src: '/vibe/project-1/index.html', caption: 'Vibe Coding Project 1' } },
         { id: 'vibe-2', type: 'page', label: 'Brand 2.0 Arc & Seismic analysis', span: [1, 1], tone: 'base', illustration: 'brand-tokens', content: { type: 'embed', src: '/vibe/brand-2-arc-seismic-analysis/index.html', title: 'Brand 2.0 Arc & Seismic analysis', description: 'A typography and color analysis tool for Brand 2.0. Compare Seismic and Arc design tokens, explore CSS and Figma variable mappings across breakpoints, and match color swatches by Delta E accuracy.' } },
         { id: 'vibe-3', type: 'page', label: 'Product layout inspector', span: [1, 1], tone: 'base', illustration: 'layout-inspector', content: { type: 'embed', src: '/vibe/product-layout-inspector/index.html', title: 'Product layout inspector', description: 'A resizable canvas for testing layouts across breakpoints. Pick a breakpoint, drag the edges, or type a width, then hover or tap an element to inspect its margins and gutters.' } },
-        { id: 'vibe-4', type: 'page', label: 'Vibe Coding 4', span: [2, 1], tone: 'base', content: { type: 'embed', src: '/vibe/project-4/index.html', caption: 'Vibe Coding Project 4' } },
+        { id: 'vibe-4', type: 'page', label: 'Design interview hub', span: [2, 1], tone: 'base', illustration: 'interview-journey', content: { type: 'embed', src: '/vibe/design-interview-hub/index.html', title: 'Design interview hub', description: 'An internal tool for design interviewers: pick the round and level to get the questions and the bar, compare levels, run a timed whiteboard session, and write the review with a Claude skill. All content shown is fictional example content modeled on the real internal rubric.' } },
         // Embeds the live client site (external src, no local folder). Never
         // name the client in copy; the iframe sends no referrer.
         { id: 'vibe-5', type: 'page', label: 'Construction company website', span: [2, 1], tone: 'base', illustration: 'construction-crane', content: { type: 'embed', src: 'https://pankuinc.com/', title: 'Construction company website', description: 'Designed and built in Framer, with a CMS and multilingual support.' } },

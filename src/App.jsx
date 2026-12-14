@@ -209,6 +209,20 @@ export default function App() {
     });
   }, []);
 
+  // PDF Lightbox: one or several documents, `[{ src, title, downloadName? }]`.
+  const openDocumentLightbox = useCallback((documents, index = 0) => {
+    const list = Array.isArray(documents) ? documents : [documents];
+    if (!list.length) return;
+    clearLightboxReturnSources();
+    setLightbox({
+      id:      `pdf-${list[0].src}`,
+      type:    'page',
+      tone:    'image',
+      label:   list[index]?.title || 'Document',
+      content: { type: 'pdf', documents: list, index },
+    });
+  }, []);
+
   const topZ = 10 + overlayStack.length * 5 + 5;
   return (
     <div className="app">
@@ -265,6 +279,7 @@ export default function App() {
                   onBack={navigateBack}
                   onImageClick={openLightbox}
                   onComparisonClick={openComparisonLightbox}
+                  onDocumentClick={openDocumentLightbox}
                   onNavigate={navigateReplace}
                   siblings={siblings}
                   zIndex={zIndex}

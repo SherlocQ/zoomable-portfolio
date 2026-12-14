@@ -8,6 +8,7 @@ import { asset } from '../utils/asset';
 import { mediaSrc } from '../utils/mediaSrc';
 import ProcessStory from './ProcessStory';
 import ResumeGlobe from './ResumeGlobe';
+import PdfLightbox from './PdfLightbox';
 import ScrollCue from './ScrollCue';
 import ProgressiveBlur from './ProgressiveBlur';
 import VimeoEmbed from './VimeoEmbed';
@@ -1017,12 +1018,13 @@ function OnThisPageMobile({ h2s }) {
 }
 
 /* ─── PageView ────────────────────────────────────────────────────────────── */
-export default function PageView({ node, onBack, onImageClick, onComparisonClick, onNavigate, siblings, isLightbox, isClosing = false, onCloseComplete, zIndex, skipLayoutTransition, isActive = true }) {
+export default function PageView({ node, onBack, onImageClick, onComparisonClick, onDocumentClick, onNavigate, siblings, isLightbox, isClosing = false, onCloseComplete, zIndex, skipLayoutTransition, isActive = true }) {
   const { content } = node;
   const tone            = node.tone || 'base';
   const isImagePage     = content.type === 'image';
   const isComparisonPage = content.type === 'comparison';
   const isEmbedPage     = content.type === 'embed';
+  const isPdfPage       = content.type === 'pdf';
   const isProject       = content.type === 'project';
   const hasHero     = isProject && ('heroImage' in content);
   const pageBodyRef = useRef(null);
@@ -1206,7 +1208,7 @@ export default function PageView({ node, onBack, onImageClick, onComparisonClick
   }, [lightboxMediaLayout.isLong]);
 
   const handleLightboxClickCapture = useCallback((event) => {
-    if (!isLightbox || lightboxSwipe.consumeSuppressedClick()) return;
+    if (!isLightbox || isPdfPage || lightboxSwipe.consumeSuppressedClick()) return;
     if (event.target.closest('.lightbox-dismiss, .lb-nav, .lb-dots, .img-page-caption-bar')) return;
     const media = isComparisonPage
       ? shellRef.current?.querySelector('.cs-lb-wrap')
@@ -1216,7 +1218,7 @@ export default function PageView({ node, onBack, onImageClick, onComparisonClick
     const outsideMedia = event.clientX < rect.left || event.clientX > rect.right
       || event.clientY < rect.top || event.clientY > rect.bottom;
     if (outsideMedia) onBack?.();
-  }, [isComparisonPage, isLightbox, lightboxSwipe, onBack]);
+  }, [isComparisonPage, isLightbox, isPdfPage, lightboxSwipe, onBack]);
 
   const motionShell = isLightbox
     ? { initial: { opacity: 1 }, animate: { opacity: 1 } }
@@ -1235,6 +1237,7 @@ export default function PageView({ node, onBack, onImageClick, onComparisonClick
     isClosing                       ? 'page-overlay--closing'  : '',
     (isImagePage || isComparisonPage) ? 'page-overlay--img'    : '',
     isEmbedPage                     ? 'page-overlay--embed'    : '',
+    isPdfPage                       ? 'page-overlay--pdf'      : '',
   ].filter(Boolean).join(' ');
 
   return (
@@ -1291,7 +1294,15 @@ export default function PageView({ node, onBack, onImageClick, onComparisonClick
         </button>
       )}
 
-      {isEmbedPage ? (
+      {isPdfPage ? (
+        <PdfLightbox
+          documents={content.documents}
+          initialIndex={content.index}
+          isClosing={isClosing}
+          isActive={isActive}
+          onDismiss={onBack}
+        />
+      ) : isEmbedPage ? (
         <div className="embed-page-body">
           <iframe
             key={content.src}
@@ -1475,7 +1486,7 @@ export default function PageView({ node, onBack, onImageClick, onComparisonClick
           <div className={`page-content${isProject ? ' page-content--project' : ''}${content.type === 'contact' ? ' page-content--contact' : ''}${content.type === 'about' ? ' page-content--about' : ''}${content.type === 'process' ? ' page-content--process' : ''}`}>
             {content.type === 'hero'    && <HeroContent    node={node} content={content} />}
             {isProject                  && <ProjectContent node={node} content={content} hasHero={hasHero} onImageClick={onImageClick} onComparisonClick={onComparisonClick} siblings={siblings} onNavigate={onNavigate} />}
-            {content.type === 'about'   && <AboutContent   node={node} content={content} />}
+            {content.type === 'about'   && <AboutContent   node={node} content={content} onDocumentClick={onDocumentClick} />}
             {content.type === 'process' && <ProcessStory content={content} />}
             {content.type === 'contact' && <ContactContent node={node} content={content} />}
             {content.type === 'craft'   && <CraftContent   node={node} content={content} />}
@@ -2178,8 +2189,8 @@ function HeroContent({ node, content }) {
   );
 }
 
-function AboutContent({ node, content }) {
-  return <ResumeGlobe node={node} content={content} />;
+function AboutContent({ node, content, onDocumentClick }) {
+  return <ResumeGlobe node={node} content={content} onDocumentClick={onDocumentClick} />;
 }
 
 function ContactContent({ content }) {

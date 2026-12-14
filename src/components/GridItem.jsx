@@ -6,6 +6,7 @@ import bricks from '../hairline/bricks';
 import crane from '../hairline/crane';
 import envelope from '../hairline/envelope';
 import folder from '../hairline/folder';
+import journey from '../hairline/journey';
 import keys from '../hairline/keys';
 import layout from '../hairline/layout';
 import ruler from '../hairline/ruler';
@@ -22,9 +23,10 @@ const ILLUSTRATIONS = {
   'brand-tokens': tokens,
   'layout-inspector': layout,
   'construction-crane': crane,
+  'interview-journey': journey,
 };
 // Figures whose pointer reading spans the whole tile, left edge to right edge.
-const STRETCH = new Set(['layout-inspector', 'construction-crane']);
+const STRETCH = new Set(['layout-inspector', 'construction-crane', 'interview-journey']);
 
 export function GridItem({ item, onItemClick }) {
   const [col, row] = item.span || [1, 1];
